@@ -7,16 +7,16 @@
   },
   "videos": [
     {
-      "url": "https://youtu.be/V8ZWTU2N9hY",
-      "title": "Graphic Menu Fifa World Cup 2026",
-      "description": "compatible with PES 2021 & Football Life",
-      "duration": "02.48"
-    },
-    {
       "url": "https://youtu.be/W5UI6kiMsXQ",
       "title": "Graphic Menu EAFC 26",
       "description": "compatible with PES 2021 & Football Life",
       "duration": "06.55"
+    },
+    {
+      "url": "https://youtu.be/V8ZWTU2N9hY",
+      "title": "Graphic Menu Fifa World Cup 2026",
+      "description": "compatible with PES 2021 & Football Life",
+      "duration": "02.48"
     }
   ]
 }
