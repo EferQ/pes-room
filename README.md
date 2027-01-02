@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37097038/README.md)
-# pes-room
-PES Room Launcher
 <div align="center">
 
 <img src="assets/icon.png" alt="PES Room icon" width="112">
